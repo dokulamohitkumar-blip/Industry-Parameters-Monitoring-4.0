@@ -1,0 +1,5 @@
+../Core/Src/flame.c:12:6:Flame_Init	16	static
+../Core/Src/flame.c:23:10:Flame_ReadADC	16	static
+../Core/Src/flame.c:45:7:Flame_GetPercentage	16	static
+../Core/Src/flame.c:60:13:Flame_GetLevel	16	static
+../Core/Src/flame.c:74:6:Flame_HandleAction	24	static

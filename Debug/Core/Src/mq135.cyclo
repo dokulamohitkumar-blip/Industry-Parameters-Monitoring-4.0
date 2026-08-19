@@ -1,0 +1,15 @@
+../Core/Src/mq135.c:25:10:MQ135_ReadADC	2
+../Core/Src/mq135.c:46:7:MQ135_GetResistance	4
+../Core/Src/mq135.c:62:7:MQ135_GetRatio	3
+../Core/Src/mq135.c:73:14:safeLog	2
+../Core/Src/mq135.c:78:7:MQ135_GetCO2	2
+../Core/Src/mq135.c:79:7:MQ135_GetNH3	2
+../Core/Src/mq135.c:80:7:MQ135_GetNOx	2
+../Core/Src/mq135.c:81:7:MQ135_GetAlcohol	2
+../Core/Src/mq135.c:82:7:MQ135_GetBenzene	2
+../Core/Src/mq135.c:83:7:MQ135_GetSmoke	2
+../Core/Src/mq135.c:92:14:normalize	3
+../Core/Src/mq135.c:99:7:MQ135_CalculateAirQuality	1
+../Core/Src/mq135.c:114:13:MQ135_GetAirQualityLevel	5
+../Core/Src/mq135.c:129:6:MQ135_Calibrate	4
+../Core/Src/mq135.c:163:6:MQ135_Init	1

@@ -1,0 +1,4 @@
+../Core/Src/bmp280.c:16:26:BME280_Write	32	static
+../Core/Src/bmp280.c:22:26:BME280_Read	32	static
+../Core/Src/bmp280.c:34:9:BME280_Init	40	static
+../Core/Src/bmp280.c:75:9:BME280_ReadData	56	static
